@@ -1,0 +1,5 @@
+model_id,model,maker,usd_per_unit,unit,median_seconds,p90_seconds,runs_30d
+google/lyria-3-clip-preview,Lyria 3 Clip Preview,Google,0.06,generation,,,
+google/lyria-3-pro-preview,Lyria 3 Pro Preview,Google,0.12,generation,33,45,236
+openai/gpt-audio,GPT Audio,OpenAI,0.1256,minute,2,4,22
+openai/gpt-audio-mini,GPT Audio Mini,OpenAI,0.0059,minute,4,14,78
